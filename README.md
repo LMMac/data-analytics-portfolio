@@ -46,4 +46,4 @@ My first end-to-end data analytics project, using a product and sales database t
 - KPI creation and dashboard design.
 - Data visualisation and business insights.
 
-[View Project 01 – shop sales analysis](01-Shop-Sales/)
+[View Project 01 – Shop Sales Analysis](https://github.com/LMMac/data-analytics-portfolio/tree/main/01-shop-sales-analysis)
