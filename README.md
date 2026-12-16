@@ -23,3 +23,27 @@ I will use this portfolio to document my learning journey and showcase practical
 ---
 
 *This portfolio documents my ongoing self-directed learning and practical development in data analytics.*
+
+## Completed Projects
+
+### 01 – Shop Sales Analysis
+
+**Status: Completed**
+
+My first end-to-end data analytics project, using a product and sales database to analyse business performance.
+
+**Tools used:**
+- DB Browser for SQLite
+- SQL
+- Power BI Desktop
+- GitHub
+
+**Skills demonstrated:**
+- Database creation and management.
+- SQL queries, aggregation and JOINs.
+- Data modelling and relationships.
+- DAX measures.
+- KPI creation and dashboard design.
+- Data visualisation and business insights.
+
+[View Project 01 – Shop Sales Analysis](01-Shop-Sales/)
